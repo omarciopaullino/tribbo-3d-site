@@ -1,0 +1,12 @@
+{
+  "name": "tribbo-3d-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site da Tribbo 3D",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

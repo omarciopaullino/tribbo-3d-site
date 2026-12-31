@@ -1,0 +1,3 @@
+name = "tribbo-3d-site"
+pages_build_output_dir = "./dist"
+compatibility_date = "2025-03-01"
